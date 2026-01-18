@@ -1,0 +1,12 @@
+# Ignore video files (GitHub upload limit)
+*.mp4
+
+# Ignore system files
+.DS_Store
+
+# Ignore editor settings
+.vscode/
+.idea/
+
+# Ignore temporary files
+*.log
